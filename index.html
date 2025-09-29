@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Elevate Labs Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-decorator"></div>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <img src= "D:\ALL MY FILES\All My Projects\Elevate Labs\Task 4\logo.png" alt="Elevate Labs Logo" />
+      </div>
+      <nav class="nav" id="mainNav">
+        <a href="#" class="nav-link">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Open Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+    <div class="under-image-info">Fast mobile-friendly design.<br>Made for Elevate Labs 🚀</div>
+    </div>
+  </div>
+
+  <section class="main-content container" id="home">
+    <h1>Welcome!</h1>
+    <p>This site adapts for demo and mobile—see the logo and image below.</p>
+    <img src= "D:\ALL MY FILES\All My Projects\Elevate Labs\Task 4\image.jpg" alt="Demo image" class="demo-img" />
+  </section>
+
+  <section class="main-content container" id="features">
+    <h2>Features</h2>
+    <ul>
+      <li>Responsive design for all devices</li>
+      <li>Mobile-friendly navigation menu</li>
+      <li>Easy-to-use interface</li>
+      <li>Customizable components</li>
+    </ul>
+  </section>
+
+  <section class="main-content container" id="about">
+    <h2>About</h2>
+    <p>This project was built to demonstrate responsive design principles using modern CSS and JavaScript. It's designed for Elevate Labs.</p>
+  </section>
+
+  <section class="main-content container" id="contact">
+    <h2>Contact</h2>
+    <p>For inquiries, please email us at <a href="mailto:contact@elevatelabs.com">contact@elevatelabs.com</a>.</p>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content container">
+      <p>&copy; 2025 Responsive Example. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const slideMenu = document.getElementById('slideMenu');
+    navToggle.addEventListener('click', e => {
+      e.stopPropagation();
+      slideMenu.classList.toggle('open');
+    });
+    document.addEventListener('click', e => {
+      if(slideMenu.classList.contains('open') && !slideMenu.contains(e.target)) {
+        slideMenu.classList.remove('open');
+      }
+    });
+  </script>
+</body>
+</html>
